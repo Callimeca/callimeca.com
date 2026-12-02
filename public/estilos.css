@@ -802,3 +802,32 @@ footer .logo { font-size: 1rem; margin-bottom: 0.5rem; }*/
   .menu-toggle-label { display: block; }
   .franja-iso .contenedor { flex-direction: column; align-items: flex-start; }
 }
+.badges{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:20px 0;
+}
+
+.badge{
+    background:#234b6b;
+    color:#fff;
+    padding:8px 16px;
+    border-radius:20px;
+    font-size:14px;
+    border:1px solid #4f89b7;
+}
+
+.credly-link{
+    margin-top:15px;
+}
+
+.credly-link a{
+    color:#6bbcff;
+    text-decoration:none;
+    font-weight:600;
+}
+
+.credly-link a:hover{
+    text-decoration:underline;
+}
